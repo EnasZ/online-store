@@ -9,7 +9,6 @@ class ProductModel {
   final String size;
   final DateTime createdAt;
   final int quantity;
-
   ProductModel({
     required this.id,
     required this.name,
